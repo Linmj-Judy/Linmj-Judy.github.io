@@ -6,7 +6,7 @@ excerpt: 'Technical report on the MiniMax-M2 family of sparse Mixture-of-Experts
 date: 2026-05-26
 venue: 'Technical Report (arXiv preprint)'
 paperurl: 'https://arxiv.org/abs/2605.26494'
-citation: 'Aili Chen, Aonian Li, Baichuan Zhou, ..., Mujie Lin, ..., et al. &quot;The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence.&quot; arXiv:2605.26494, 2026.'
+citation: 'Aili Chen, Aonian Li, Baichuan Zhou, ..., <strong>Mujie Lin</strong>, ..., et al. &quot;The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence.&quot; arXiv:2605.26494, 2026.'
 ---
 
 ## Links

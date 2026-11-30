@@ -5,14 +5,13 @@ permalink: /publication/2026-bezicast
 excerpt: 'A training-free diffusion acceleration framework that forecasts output-proximal denoising representations along low-order Bézier trajectories, with Tikhonov-stabilized control-point fitting and a convex-hull-inspired guardrail against aggressive extrapolation. Accelerates FLUX.1 by up to 4.79× and HunyuanVideo by up to 4.11× while preserving generation quality.'
 date: 2026-10-08
 venue: 'Conference on Neural Information Processing Systems (NeurIPS 2026), poster'
-paperurl: ''
-citation: 'Lei Zhu#, Mujie Lin#, Ruochong Zheng, Guangyi Wang, Hao Li, Peng Jin, Chang Liu&dagger;, Jie Chen&dagger;. &quot;Tikhonov-Stabilized Bézier Representation Forecasting for Training-free Diffusion Acceleration.&quot; <i>NeurIPS</i>, 2026.'
+paperurl: 'https://arxiv.org/abs/2610.16448'
+citation: 'Lei Zhu#, <strong>Mujie Lin</strong>#, Ruochong Zheng, Guangyi Wang, Hao Li, Peng Jin, Chang Liu&dagger;, Jie Chen&dagger;. &quot;Tikhonov-Stabilized Bézier Representation Forecasting for Training-free Diffusion Acceleration.&quot; <i>NeurIPS</i>, 2026.'
 ---
 
 ## Links
 
-- **Paper**: TBD — *add OpenReview / proceedings URL*
-- **Code**: TBD — *add GitHub repository URL*
+- [Paper on arXiv](https://arxiv.org/abs/2610.16448)
 
 ## Abstract
 

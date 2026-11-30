@@ -6,7 +6,7 @@ excerpt: 'Multimodal scientific literature understanding model for molecules, ta
 date: 2024-03-01
 venue: 'arXiv preprint'
 paperurl: 'https://arxiv.org/abs/2403.10301'
-citation: 'Hengxing Cai, Xiaochen Cai, Shuwen Yang, Jiankun Wang, Lin Yao, Zhifeng Gao, Junhan Chang, Sihang Li, Mingjun Xu, Changxin Wang, Hongshuai Wang, Yongge Li, Mujie Lin, Yaqi Li, Yuqi Yin, Zheng Cheng, Zifeng Zhao, Linfeng Zhang, Guolin Ke. &quot;Uni-SMART: Universal Science Multimodal Analysis and Research Transformer.&quot; arXiv:2403.10301, 2024.'
+citation: 'Hengxing Cai, Xiaochen Cai, Shuwen Yang, Jiankun Wang, Lin Yao, Zhifeng Gao, Junhan Chang, Sihang Li, Mingjun Xu, Changxin Wang, Hongshuai Wang, Yongge Li, <strong>Mujie Lin</strong>, Yaqi Li, Yuqi Yin, Zheng Cheng, Zifeng Zhao, Linfeng Zhang, Guolin Ke. &quot;Uni-SMART: Universal Science Multimodal Analysis and Research Transformer.&quot; arXiv:2403.10301, 2024.'
 ---
 
 ## Links

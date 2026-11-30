@@ -6,7 +6,7 @@ excerpt: 'An open-source scientific research agent built around persistent compu
 date: 2026-09-14
 venue: 'arXiv preprint (arXiv:2609.15096)'
 paperurl: 'https://arxiv.org/abs/2609.15096'
-citation: 'Gongbo Zhang*, Hao Li*, Yu Wang, Mujie Lin, Liuzhenghao Lv, Yicheng Mao, Yimi Wang, Jun Zhu, Minhan Tang, Zhengxiang Jiang, Yusong Wang, Jiayu Yao, Kunpeng Ning, Dawei Pang, Yonghong Tian, OpenAI4S Community, Yuyang Liu, Li Yuan. &quot;OpenAI4S: Code as Action, Science as Sessions.&quot; <i>arXiv preprint</i> arXiv:2609.15096, 2026.'
+citation: 'Gongbo Zhang*, Hao Li*, Yu Wang, <strong>Mujie Lin</strong>, Liuzhenghao Lv, Yicheng Mao, Yimi Wang, Jun Zhu, Minhan Tang, Zhengxiang Jiang, Yusong Wang, Jiayu Yao, Kunpeng Ning, Dawei Pang, Yonghong Tian, OpenAI4S Community, Yuyang Liu, Li Yuan. &quot;OpenAI4S: Code as Action, Science as Sessions.&quot; <i>arXiv preprint</i> arXiv:2609.15096, 2026.'
 ---
 
 ## Links

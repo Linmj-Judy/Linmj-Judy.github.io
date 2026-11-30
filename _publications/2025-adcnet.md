@@ -4,9 +4,9 @@ collection: publications
 permalink: /publication/2025-adcnet
 excerpt: 'A unified deep learning framework for antibody-drug conjugate activity prediction, integrating antigen, antibody, linker, payload, and DAR representations with ESM-2 and FG-BERT. Published in Briefings in Bioinformatics.'
 date: 2025-05-27
-venue: 'Briefings in Bioinformatics (SCI Q1, IF = 7.7)'
+venue: 'Briefings in Bioinformatics'
 paperurl: 'https://academic.oup.com/bib/article/26/3/bbaf228/8151285'
-citation: 'Liye Chen#, Biaoshun Li#, Yihao Chen#, Mujie Lin, Shipeng Zhang, Chenxin Li, Yu Pang, Ling Wang. &quot;ADCNet: a unified framework for predicting the activity of antibody-drug conjugates.&quot; <i>Brief. Bioinform.</i>, 2025.'
+citation: 'Liye Chen#, Biaoshun Li#, Yihao Chen#, <strong>Mujie Lin</strong>, Shipeng Zhang, Chenxin Li, Yu Pang, Ling Wang. &quot;ADCNet: a unified framework for predicting the activity of antibody-drug conjugates.&quot; <i>Brief. Bioinform.</i>, 2025.'
 ---
 
 ## Links

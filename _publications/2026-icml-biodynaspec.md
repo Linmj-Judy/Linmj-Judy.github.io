@@ -6,7 +6,7 @@ excerpt: 'A spatio-spectral generative framework for long-horizon protein molecu
 date: 2026-01-01
 venue: 'International Conference on Machine Learning (ICML 2026)'
 paperurl: 'https://icml.cc/virtual/2026/poster/63769'
-citation: 'Mujie Lin, Yutian Liu, Yudi Guo, Yanzhen Hou, Yiheng Tao, Ruochong Zheng, Kaiwen Cheng, Xin Shan, Youdong Mao, Jie Chen. &quot;BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation.&quot; <i>ICML</i>, 2026.'
+citation: '<strong>Mujie Lin</strong>, Yutian Liu, Yudi Guo, Yanzhen Hou, Yiheng Tao, Ruochong Zheng, Kaiwen Cheng, Xin Shan, Youdong Mao, Jie Chen. &quot;BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation.&quot; <i>ICML</i>, 2026.'
 ---
 
 ## Links

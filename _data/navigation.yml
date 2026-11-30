@@ -1,7 +1,7 @@
-# main links
 main:
   - title: "Publications"
     url: /publications/
-
-  - title: "Engineering"
-    url: /engineering/
+  - title: "Research"
+    url: "/#research-interests"
+  - title: "Experience"
+    url: "/#research-experience"

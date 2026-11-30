@@ -6,7 +6,7 @@ excerpt: 'A framework for jointly generating protein backbones and their second-
 date: 2026-09-26
 venue: 'arXiv preprint (arXiv:2609.32309)'
 paperurl: 'https://arxiv.org/abs/2609.32309'
-citation: 'Yutian Liu#, Mujie Lin#, Lanqian Zhang#, Meng Fan, Chang Liu&dagger;, Zhiwei Nie&dagger;, Siwei Ma&dagger;. &quot;PhiFold: Towards Dynamic Protein Design with Physics-Structured Covariance Modeling.&quot; <i>arXiv preprint</i> arXiv:2609.32309, 2026.'
+citation: 'Yutian Liu#, <strong>Mujie Lin</strong>#, Lanqian Zhang#, Meng Fan, Chang Liu&dagger;, Zhiwei Nie&dagger;, Siwei Ma&dagger;. &quot;PhiFold: Towards Dynamic Protein Design with Physics-Structured Covariance Modeling.&quot; <i>arXiv preprint</i> arXiv:2609.32309, 2026.'
 ---
 
 ## Links

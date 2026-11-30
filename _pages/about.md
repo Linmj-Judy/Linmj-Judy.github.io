@@ -9,219 +9,139 @@ redirect_from:
 
 <div class="home-page" markdown="1">
 
-Hi there! I am **Mujie Lin (林慕婕)**, an M.S. student in Computer Science at the [School of Electronic and Computer Engineering](https://www.ece.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/), supervised by [Prof. Jie Chen](https://www.ece.pku.edu.cn/info/1046/2492.htm) at the [AIMIA Lab](https://aimia-pku.github.io/), and co-supervised by [Prof. Youdong Mao](https://www.aais.pku.edu.cn/info/1424/2799.htm). Before that, I received my B.S. in Biotechnology, with a minor in Computer Science, from the [South China University of Technology](https://www.scut.edu.cn/).
+I am **Mujie Lin (林慕婕)**, a master’s student in Computer Science and Technology at [Peking University](https://www.pku.edu.cn/). I work with [Prof. Jie Chen](https://www.ece.pku.edu.cn/info/1046/2492.htm) in the [AIMIA Lab](https://aimia-pku.github.io/) and am co-supervised by [Prof. Youdong Mao](https://www.aais.pku.edu.cn/info/1424/2799.htm). I studied biotechnology and minored in computer science at [South China University of Technology](https://www.scut.edu.cn/).
 
-My research focuses on **AI for Science** and **LLM for Science**, spanning **scientific reasoning and agents, biomolecular dynamics and design, and generative modeling**. I am particularly interested in building reliable scientific AI systems that combine foundation model reasoning, physically grounded generation, and verifiable scientific computation.
+I study **generative models and reasoning agents for scientific discovery**. In BioDynaSpec, I developed a diffusion model for how proteins move over time. In BeziCast, I worked on making diffusion inference faster for images and video. My work at MiniMax and iQuestLab asks how a model can use computational feedback to check its reasoning and improve its next attempt.
 
-<!-- My research spans two complementary directions: **large language models and scientific agents**, focusing on post-training, evaluation, and scientific reasoning; and **scientific foundation and generative models**, with applications in biomolecular dynamics, protein and molecular design, and AI-driven drug discovery.
+## Research Interests
 
-I am particularly interested in bridging **foundation model reasoning and biomolecular modeling** to advance reliable, verifiable, and AI-driven scientific discovery. -->
+* **Generative models and scientific foundation models.** I study how to represent molecular motion across time scales and how to reduce the cost of diffusion inference. See [BioDynaSpec](/publication/2026-icml-biodynaspec), [BeziCast](/publication/2026-bezicast), and [PhiFold](/publication/2026-phifold).
+* **Scientific reasoning and agents.** I study how agents use tools, keep track of evidence across experiments, and test scientific claims. See [SciGap](#scigap) and [OpenAI4S](/publication/2026-openai4s).
+* **Foundation model post-training and evaluation.** I build tasks whose results can be checked by running code or scientific tools. At iQuestLab, I use this feedback to train scientific language models.
 
-
-<iframe
-  src="{{ '/research-interests.html' | relative_url }}"
-  title="Research Interests"
-  style="width:100%;height:800px;border:0;"
-  loading="lazy">
-</iframe>
-
-
-<!-- ## Research Interest
-
-* **Generative modeling for biomolecular dynamics:** spatio-spectral, autoregressive, and diffusion-based models for long-horizon protein and molecular dynamics generation.
-* **AI-driven drug discovery:** molecular representation learning, property and phenotype prediction, virtual screening, and benchmark/platform development for medicinal chemistry.
-* **Scientific foundation models:** multimodal and language models for scientific literature understanding, molecular knowledge reasoning, and AI4S evaluation.
-* **Efficient scientific ML systems:** scalable training, inference acceleration, automated evaluation, and reproducible pipelines for research deployment.
- -->
-
-<!-- ## Research Interests
-
-* **Large Language Models and Scientific Agents**
-  * **Foundation model evaluation and post-training** LLM evaluation, capability-driven data synthesis, supervised fine-tuning, reinforcement learning, and evaluation-driven model improvement.
-  * **Scientific reasoning and agentic intelligence:** Scientific knowledge reasoning, tool-augmented problem solving, scientific agent post-training, and verifiable research workflows.
-
-* **Scientific Foundation and Generative Models**
-  * **Biomolecular dynamics:** Spatiotemporal and spatio-spectral generative modeling, autoregressive and diffusion-based molecular dynamics generation, and conformational ensemble modeling.
-  * **Protein and molecular design:** Structure-conditioned generation, sequence–structure co-design, protein–ligand modeling, and dynamics-guided biomolecular design.
-  * **AI-driven drug discovery:** Molecular representation learning, property and phenotype prediction, and virtual screening for medicinal chemistry. -->
-
-## News
-
-* **2026.10:** **[BeziCast](/publication/2026-bezicast)** (co-first author work) accepted to NeurIPS 2026 as a poster — training-free diffusion acceleration via Tikhonov-stabilized Bézier representation forecasting.
-* **2026.09:** **[PhiFold](/publication/2026-phifold)** (co-first author work) released on arXiv — dynamic protein design via physics-structured covariance modeling.
-* **2026.09:** **[OpenAI4S](/publication/2026-openai4s)** released on arXiv — an open-source scientific research agent with persistent execution and session-level provenance ([code](https://github.com/PKU-YuanGroup/OpenAI4S)).
-* **2026.06:** **[SyntheticBench](/publication/2026-syntheticbench)** (work done during internship at Syneron Bio & KAUST Center of Excellence on Generative AI) accepted to *Genomics, Proteomics & Bioinformatics* (SCI, JCR Q1 TOP, IF = 13.9).
-* **2026.05:** Co-authored **[The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](/publication/2026-minimax-m2)**, an technical report on sparse Mixture-of-Experts models and agent-native reinforcement learning.
-* **2026.05:** **[BioDynaSpec](/publication/2026-icml-biodynaspec)** (first-author work) accepted to ICML 2026.
-* **2025.11:** **[ProAR](/publication/2026-aaai-proar)** accepted to AAAI 2026.
-* **2025.06:** Contributed to **[MiniMax-M1](https://arxiv.org/abs/2506.13585)** in the MiniMax Foundation Language Model Team.
-* **2025.05:** **[ADCNet](/publication/2025-adcnet)** published in *Briefings in Bioinformatics* (SCI, JCR Q1, IF = 8.7).
-* **2025.02:** Joined the **MiniMax Foundation Language Model Team** as a research intern.
-* **2025.01:** **[SciAssess](https://aclanthology.org/2025.findings-naacl.125/)** (work done during internship at [DP Technology](https://www.dp.tech/)) accepted to NAACL 2025 Findings.
-* **2024.05:** **[MalariaFlow](/publication/2024-malariaflow)** (first-author work) published in *European Journal of Medicinal Chemistry* (SCI, JCR Q1, IF = 6.4).
-* **2023.11:** **[FG-BERT](/publication/2023-fg-bert)** (second-author work) published in *Briefings in Bioinformatics* (SCI, JCR Q1, IF = 8.7).
-
-## Selected Publications and Preprints
-
-<div class="home-publication" markdown="1">
-<div class="home-pub-venue">NeurIPS 2026</div>
-<div class="home-pub-body" markdown="1">
-**[Tikhonov-Stabilized Bézier Representation Forecasting for Training-free Diffusion Acceleration](/publication/2026-bezicast)**
-
-Lei Zhu#, **Mujie Lin**#, Ruochong Zheng, Guangyi Wang, Hao Li, Peng Jin, Chang Liu†, Jie Chen†
-
-[[Publication page](/publication/2026-bezicast)]
-
-Training-free diffusion acceleration by forecasting output-proximal denoising representations along low-order Bézier trajectories, with Tikhonov-stabilized control-point fitting. Up to 4.79× speedup on FLUX.1 and 4.11× on HunyuanVideo.
-</div>
-</div>
-
-<div class="home-publication" markdown="1">
-<div class="home-pub-venue">arXiv 2026</div>
-<div class="home-pub-body" markdown="1">
-**[PhiFold: Towards Dynamic Protein Design with Physics-Structured Covariance Modeling](/publication/2026-phifold)**
-
-Yutian Liu#, **Mujie Lin**#, Lanqian Zhang#, Meng Fan, Chang Liu†, Zhiwei Nie†, Siwei Ma†
-
-[[Paper](https://arxiv.org/abs/2609.32309)]
-
-Joint generation of protein backbones and their second-order dynamics via a compact, physically constrained covariance representation.
-</div>
-</div>
-
-<div class="home-publication" markdown="1">
-<div class="home-pub-venue">arXiv 2026</div>
-<div class="home-pub-body" markdown="1">
-**[OpenAI4S: Code as Action, Science as Sessions](/publication/2026-openai4s)**
-
-Gongbo Zhang*, Hao Li*, Yu Wang, **Mujie Lin**, Liuzhenghao Lv, Yicheng Mao, Yimi Wang, Jun Zhu, Minhan Tang, Zhengxiang Jiang, Yusong Wang, Jiayu Yao, Kunpeng Ning, Dawei Pang, Yonghong Tian, OpenAI4S Community, Yuyang Liu, Li Yuan
-
-[[Paper](https://arxiv.org/abs/2609.15096)] [[Code](https://github.com/PKU-YuanGroup/OpenAI4S)]
-
-Open-source scientific research agent with a persistent runtime, append-only Action Ledger, and workspace checkpoints for inspectable, resumable, and reproducible long-horizon studies.
-</div>
-</div>
+## Selected Research
 
 <div class="home-publication" markdown="1">
 <div class="home-pub-venue">ICML 2026</div>
 <div class="home-pub-body" markdown="1">
-**[BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation](/publication/2026-icml-biodynaspec)**
+**[BioDynaSpec](/publication/2026-icml-biodynaspec)**
 
-**Mujie Lin**, Yutian Liu, Yudi Guo, Yanzhen Hou, Yiheng Tao, Ruochong Zheng, Kaiwen Cheng, Xin Shan, Youdong Mao, Jie Chen
+**Mujie Lin**, Yutian Liu, Yudi Guo, et al. · **First author**
 
-[[Paper](https://icml.cc/virtual/2026/poster/63769)] [[Code](https://github.com/Linmj-Judy/BioDynaSpec)]
+Proteins move on several time scales. I developed the spatio-spectral autoregressive diffusion framework and independently implemented the full pipeline, from molecular dynamics preprocessing to training, sampling, and trajectory evaluation.
 
-Spatio-spectral generative modeling for long-horizon protein dynamics, reducing trajectory error by over 60% on ATLAS.
+[Paper](https://proceedings.mlr.press/v306/lin26x.html) · [Code](https://github.com/Linmj-Judy/BioDynaSpec)
 </div>
 </div>
 
 <div class="home-publication" markdown="1">
-<div class="home-pub-venue">AAAI 2026</div>
+<div class="home-pub-venue">NeurIPS 2026</div>
 <div class="home-pub-body" markdown="1">
-**[ProAR: Probabilistic Autoregressive Modeling for Molecular Dynamics](/publication/2026-aaai-proar)**
+**[BeziCast](/publication/2026-bezicast)**
 
-Kaiwen Cheng, Yutian Liu, Zhiwei Nie, **Mujie Lin**, Yanzhen Hou, Yiheng Tao, Chang Liu, Jie Chen, Youdong Mao, Yonghong Tian
+Lei Zhu, **Mujie Lin**, Ruochong Zheng, et al. · **Co-first author**
 
-[[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/36974)]
+We forecast intermediate denoising representations along Bézier curves to skip computation during diffusion sampling. Without retraining, BeziCast speeds up FLUX.1 by up to 4.79× and HunyuanVideo by up to 4.11×.
 
-Probabilistic autoregressive generation of molecular dynamics trajectories with anti-drifting sampling for long-horizon stability.
+[Paper](https://arxiv.org/abs/2610.16448)
 </div>
 </div>
 
 <div class="home-publication" markdown="1">
 <div class="home-pub-venue">arXiv 2026</div>
 <div class="home-pub-body" markdown="1">
-**[The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](/publication/2026-minimax-m2)**
+**[PhiFold](/publication/2026-phifold)**
 
-Aili Chen, Aonian Li, ..., **Mujie Lin**, ..., et al.
+Yutian Liu, **Mujie Lin**, Lanqian Zhang, et al. · **Co-first author**
 
-[[Paper](https://arxiv.org/abs/2605.26494)] [[Models](https://huggingface.co/MiniMaxAI/MiniMax-M2)]
+We model a protein backbone together with the correlated motion of its residues, so a design can specify both a structure and how it fluctuates.
 
-Technical report on sparse Mixture-of-Experts models, agent-native reinforcement learning, and real-world agentic intelligence.
+[Paper](https://arxiv.org/abs/2609.32309)
 </div>
 </div>
 
 <div class="home-publication" markdown="1">
-<div class="home-pub-venue">arXiv 2025</div>
+<div class="home-pub-venue">arXiv 2026</div>
 <div class="home-pub-body" markdown="1">
-**[MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](https://arxiv.org/abs/2506.13585)**
+**[OpenAI4S](/publication/2026-openai4s)**
 
-Aili Chen, Aonian Li, ..., **Mujie Lin**, ..., et al.
+Gongbo Zhang, Hao Li, Yu Wang, **Mujie Lin**, et al.
 
-[[Paper](https://arxiv.org/abs/2506.13585)] [[Code](https://github.com/MiniMax-AI/MiniMax-M1)] [[Models](https://huggingface.co/collections/MiniMaxAI/minimax-m1)]
+A scientific agent runs code in a persistent workspace and records each action, so a researcher can inspect or resume an experiment across sessions.
 
-Open-weight hybrid-attention reasoning model. I built automated evaluation infrastructure and reasoning benchmarks for large-scale model iteration.
+[Paper](https://arxiv.org/abs/2609.15096) · [Code](https://github.com/PKU-YuanGroup/OpenAI4S)
 </div>
 </div>
 
 <div class="home-publication" markdown="1">
-<div class="home-pub-venue">BIB 2025</div>
+<div class="home-pub-venue">Findings of NAACL 2025</div>
 <div class="home-pub-body" markdown="1">
-**[ADCNet: a unified framework for predicting the activity of antibody-drug conjugates](/publication/2025-adcnet)**
+**[SciAssess](/publication/2025-sciassess)**
 
-Liye Chen#, Biaoshun Li#, Yihao Chen#, **Mujie Lin**, Shipeng Zhang, Chenxin Li, Yu Pang, Ling Wang
+Hengxing Cai, Xiaochen Cai, Junhan Chang, et al., including **Mujie Lin**
 
-[[Paper](https://academic.oup.com/bib/article/26/3/bbaf228/8151285)] [[Code](https://github.com/idrugLab/ADCNet)] [[Webserver](https://ADCNet.idruglab.cn)]
+I helped build biology tasks that test whether language models can recover scientific evidence from text and figures, including gene–disease relationships and molecular structures in patents.
 
-A unified deep learning framework for antibody-drug conjugate activity prediction, integrating antigen, antibody, linker, payload, and DAR representations.
+[Paper](https://aclanthology.org/2025.findings-naacl.125/) · [Code](https://github.com/sci-assess/SciAssess)
 </div>
 </div>
 
 <div class="home-publication" markdown="1">
-<div class="home-pub-venue">EJMC 2024</div>
+<div class="home-pub-venue">Technical reports</div>
 <div class="home-pub-body" markdown="1">
-**[MalariaFlow: A Comprehensive Deep Learning Platform for Multistage Phenotypic Antimalarial Drug Discovery](/publication/2024-malariaflow)**
+**MiniMax-M1 and M2**
 
-**Mujie Lin**, Junxi Cai, Yuancheng Wei, Xinru Peng, Qianhui Luo, Biaoshun Li, Yihao Chen, Ling Wang
+Aili Chen, Aonian Li, et al., including **Mujie Lin**
 
-[[Paper](https://www.sciencedirect.com/science/article/pii/S0223523424006573)][[Webserver](https://malariaflow.idruglab.cn)]
+I built reasoning and coding evaluations and concurrent execution sandboxes to help distinguish model errors from errors in the evaluation software.
 
-A curated antimalarial activity prediction platform for multistage phenotypic drug discovery.
+[M1 report](/publication/2025-minimax-m1) · [M2 report](/publication/2026-minimax-m2)
 </div>
 </div>
 
-<div class="home-publication" markdown="1">
-<div class="home-pub-venue">arXiv 2024</div>
-<div class="home-pub-body" markdown="1">
-**[Uni-SMART: Universal Science Multimodal Analysis and Research Transformer](/publication/2024-uni-smart)**
+Earlier work includes [MalariaFlow](/publication/2024-malariaflow) (first author) and [DeepCancerMap](/publication/2023-deepcancermap) (co-first author). [Full publication list](/publications/)
 
-Hengxing Cai, Xiaochen Cai, Shuwen Yang, Jiankun Wang, Lin Yao, ..., **Mujie Lin**, ..., Guolin Ke
+### SciGap
+{: #scigap}
 
-[[Project](https://uni-smart.dp.tech/)] [[Paper](https://arxiv.org/abs/2403.10301)] [[Code](https://github.com/dptech-corp/Uni-SMART)]
+I proposed and led SciGap at MiniMax to study whether an agent can independently test a finding from the scientific literature. I built a pipeline that turns published findings into executable tasks and designed evaluations that check both the experimental steps and the final result.
 
-Multimodal scientific literature understanding for molecules, tables, and charts; featured as Hugging Face Paper of the Day.
-</div>
-</div>
+## Research Experience
+{: #research-experience}
 
-<div class="home-publication" markdown="1">
-<div class="home-pub-venue">BIB 2023</div>
-<div class="home-pub-body" markdown="1">
-**[FG-BERT: a generalized and self-supervised functional group-based molecular representation learning framework for properties prediction](/publication/2023-fg-bert)**
+**iQuestLab (UbiQuant) · Life Science LLM Research Intern**<br>
+Sep 2026 – present. I develop verifiable reasoning data for scientific LLM post-training and build distributed services that use scientific models and tools to evaluate candidate answers.
 
-Biaoshun Li, **Mujie Lin**, Tiegen Chen, Ling Wang
+**MiniMax · LLM Algorithm Intern, Foundation Language Model Team**<br>
+Feb – Sep 2025. I led [SciGap](#scigap) and built evaluation infrastructure for the MiniMax-M1 and M2 series, including test-based verification of generated code.
 
-[[Paper](https://academic.oup.com/bib/article/24/6/bbad398/7337693)] [[Code](https://github.com/idrugLab/FG-BERT)]
+**Syneron Bio & KAUST Center of Excellence on Generative AI · Machine Learning Research Intern**<br>
+Dec 2024 – Mar 2025. I contributed to [SyntheticBench](/publication/2026-syntheticbench), curating data and comparing structure prediction methods for chemically modified peptides.
 
-Functional-group-based molecular representation learning for transferable molecular property prediction, pertained based on ~1.45 million unlabeled drug-like molecules.
-</div>
-</div>
+**Westlake University · Visiting Student, AI Computational Biology Lab**<br>
+Jul – Aug 2024.
 
-## Educations
+**DP Technology · AI for Science Research Intern**<br>
+Jul 2023 – Mar 2024. I developed biology evaluation tasks for [SciAssess](/publication/2025-sciassess) and [Uni-SMART](/publication/2024-uni-smart), covering scientific text and molecular diagrams.
 
-* **2025.09 - now**, M.S. student in Computer Science and Technology, Peking University
-* **2021.09 - 2025.06**, B.S. in Biotechnology, Minor in Computer Science, South China University of Technology
+[Research engineering projects](/engineering/)
 
-## Internships
+## News
 
-* **2025.02 - 2025.08**, LLM Algorithm Intern, Foundation Language Model Team, MiniMax
-* **2024.12 - 2025.03**, Machine Learning Research Intern, Syneron Bio & KAUST Center of Excellence on Generative AI
-* **2024.07 - 2024.08**, Visiting Student, AI Computational Biology Lab, Westlake University
-* **2023.07 - 2024.03**, AI4S Innovative Algorithm Researcher Intern, DP Technology
+* **Oct 2026** · [BeziCast](/publication/2026-bezicast) was accepted to NeurIPS.
+* **Sep 2026** · We released the [PhiFold preprint](/publication/2026-phifold).
+* **Sep 2026** · We released [OpenAI4S](/publication/2026-openai4s) and its [code](https://github.com/PKU-YuanGroup/OpenAI4S).
+* **Jun 2026** · [SyntheticBench](/publication/2026-syntheticbench) was accepted to *Genomics, Proteomics & Bioinformatics*.
+* **May 2026** · [BioDynaSpec](/publication/2026-icml-biodynaspec) was accepted to ICML.
+
+## Education
+
+* **Peking University** · M.Phil. in Computer Science and Technology, Sep 2025 – Jun 2028 (expected). First-year rank **10/115 (top 8.7%)**.
+* **South China University of Technology** · B.S. in Biotechnology, minor in Computer Science, Sep 2021 – Jun 2025.
 
 ## Honors and Awards
 
-* **2026:** Peking University Merit Student<br>
-  Ranked 10th out of 115 students (top 8.7%) in the first academic year of the M.S. program.
+* **2026:** Peking University Merit Student
 * **2024:** **National College Student Innovation Training Program, Outstanding Completion | Project Leader**<br>
   Project: [*Application of a Multitask Deep Learning Algorithm for PI3K/AKT/mTOR (PAM) Pathway Inhibitor Activity Prediction and Development of a Cloud Computing Platform*](https://www.gjcxcy.cn/ZPZS/GGCG/Detail?XaBaZWAVWb1xqQ0hBBvLREBkPM1Mjfn2p9Hm4q8aStIhy7vmV7p010RBMUOz2o07) (Project No. 202310561121).<br>
   Selected as a Reform Achievement Showcase Project at the National College Students' Innovation Annual Conference, one of only four projects selected university-wide.

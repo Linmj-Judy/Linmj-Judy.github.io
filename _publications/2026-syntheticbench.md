@@ -4,10 +4,10 @@ collection: publications
 permalink: /publication/2026-syntheticbench
 excerpt: 'A benchmark study evaluating leading all-atom structure prediction models on canonical and modified peptide–protein complexes, providing practical guidance for protocol selection across diverse peptide design scenarios.'
 date: 2026-06-04
-venue: 'Genomics, Proteomics & Bioinformatics (SCI Q1 TOP, IF = 13.9)'
+venue: 'Genomics, Proteomics & Bioinformatics'
 paperurl: ''
 
-citation: 'Yu Wang, Yifan Deng, Fuming Zeng, Mujie Lin, Tao Guo, Bin Cong, Shiwei Sun, Xin Gao. "Structure Prediction of Peptides Containing Non-Canonical Amino Acids: A Comprehensive Benchmark of Full-Atom Prediction Algorithms." <i>Genomics, Proteomics & Bioinformatics</i>, accepted, 2026.'
+citation: 'Yu Wang, Yifan Deng, Fuming Zeng, <strong>Mujie Lin</strong>, Tao Guo, Bin Cong, Shiwei Sun, Xin Gao. "Structure Prediction of Peptides Containing Non-Canonical Amino Acids: A Comprehensive Benchmark of Full-Atom Prediction Algorithms." <i>Genomics, Proteomics & Bioinformatics</i>, accepted, 2026.'
 
 ---
 
