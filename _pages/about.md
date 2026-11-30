@@ -11,13 +11,14 @@ redirect_from:
 
 I am **Mujie Lin (林慕婕)**, a master’s student in Computer Science and Technology at [Peking University](https://www.pku.edu.cn/). I work with [Prof. Jie Chen](https://www.ece.pku.edu.cn/info/1046/2492.htm) in the [AIMIA Lab](https://aimia-pku.github.io/) and am co-supervised by [Prof. Youdong Mao](https://www.aais.pku.edu.cn/info/1424/2799.htm). I studied biotechnology and minored in computer science at [South China University of Technology](https://www.scut.edu.cn/).
 
-I study **generative models and reasoning agents for scientific discovery**. In BioDynaSpec, I developed a diffusion model for how proteins move over time. In BeziCast, I worked on making diffusion inference faster for images and video. My work at MiniMax and iQuestLab asks how a model can use computational feedback to check its reasoning and improve its next attempt.
+My research focuses on **AI for Science** and **LLM for Science**, spanning **scientific reasoning and agents, biomolecular dynamics and design, and generative modeling**. I am particularly interested in building reliable scientific AI systems that combine foundation model reasoning, physically grounded generation, and verifiable scientific computation.
 
-## Research Interests
-
-* **Generative models and scientific foundation models.** I study how to represent molecular motion across time scales and how to reduce the cost of diffusion inference. See [BioDynaSpec](/publication/2026-icml-biodynaspec), [BeziCast](/publication/2026-bezicast), and [PhiFold](/publication/2026-phifold).
-* **Scientific reasoning and agents.** I study how agents use tools, keep track of evidence across experiments, and test scientific claims. See [SciGap](#scigap) and [OpenAI4S](/publication/2026-openai4s).
-* **Foundation model post-training and evaluation.** I build tasks whose results can be checked by running code or scientific tools. At iQuestLab, I use this feedback to train scientific language models.
+<iframe id="research-interests"
+  src="{{ '/research-interests.html' | relative_url }}"
+  title="Research Interests"
+  style="width:100%;height:800px;border:0;"
+  loading="lazy">
+</iframe>
 
 ## Selected Research
 
