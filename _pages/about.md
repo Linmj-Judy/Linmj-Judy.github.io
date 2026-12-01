@@ -43,7 +43,7 @@ Feel free to [reach out](mailto:{{ site.author.email }}) if you're interested in
 <small># and * indicate equal contribution.</small>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/biodynaspec.webp"><img src="/images/publications/biodynaspec.webp" width="785" height="508" loading="lazy" alt="BioDynaSpec spatio-spectral diffusion framework"></a>
+<div class="home-pub-figure"><a href="/images/publications/biodynaspec.webp"><img src="/images/publications/biodynaspec.webp" width="785" height="508" loading="lazy" alt="BioDynaSpec spatio-spectral diffusion framework"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">ICML 2026</div>
 
@@ -59,7 +59,7 @@ Autoregressive diffusion in the spatio-spectral domain for long-horizon protein 
 
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/bezicast.webp"><img src="/images/publications/bezicast.webp" width="1000" height="513" loading="lazy" alt="BeziCast representation forecasting"></a>
+<div class="home-pub-figure"><a href="/images/publications/bezicast.webp"><img src="/images/publications/bezicast.webp" width="1000" height="513" loading="lazy" alt="BeziCast representation forecasting"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">NeurIPS 2026</div>
 
@@ -74,7 +74,7 @@ Training-free diffusion acceleration by forecasting output-proximal denoising re
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/phifold.webp"><img src="/images/publications/phifold.webp" width="919" height="454" loading="lazy" alt="PhiFold model overview"></a>
+<div class="home-pub-figure"><a href="/images/publications/phifold.webp"><img src="/images/publications/phifold.webp" width="919" height="454" loading="lazy" alt="PhiFold model overview"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">arXiv 2026</div>
 
@@ -89,7 +89,7 @@ Dynamics-aware protein design through joint generation of protein backbones and 
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/openai4s.webp"><img src="/images/publications/openai4s.webp" width="980" height="511" loading="lazy" alt="OpenAI4S research workflow"></a>
+<div class="home-pub-figure"><a href="/images/publications/openai4s.webp"><img src="/images/publications/openai4s.webp" width="980" height="511" loading="lazy" alt="OpenAI4S research workflow"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">arXiv 2026</div>
 
@@ -104,7 +104,7 @@ An open-source scientific research agent with persistent execution and provenanc
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/proar.webp"><img src="/images/publications/proar.webp" width="467" height="365" loading="lazy" alt="ProAR autoregressive sampling strategies"></a>
+<div class="home-pub-figure"><a href="/images/publications/proar.webp"><img src="/images/publications/proar.webp" width="467" height="365" loading="lazy" alt="ProAR autoregressive sampling strategies"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">AAAI 2026</div>
 
@@ -119,7 +119,7 @@ Probabilistic autoregressive generation of molecular dynamics trajectories with 
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/minimax-m2.webp"><img src="/images/publications/minimax-m2.webp" width="942" height="468" loading="lazy" alt="MiniMax-M2 series benchmark results"></a>
+<div class="home-pub-figure"><a href="/images/publications/minimax-m2.webp"><img src="/images/publications/minimax-m2.webp" width="942" height="468" loading="lazy" alt="MiniMax-M2 series benchmark results"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">arXiv 2026</div>
 
@@ -134,7 +134,7 @@ A series of sparse mixture-of-experts models optimized for reasoning, coding, an
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/minimax-m1.webp"><img src="/images/publications/minimax-m1.webp" width="941" height="329" loading="lazy" alt="MiniMax-M1 benchmark performance and inference cost"></a>
+<div class="home-pub-figure"><a href="/images/publications/minimax-m1.webp"><img src="/images/publications/minimax-m1.webp" width="941" height="329" loading="lazy" alt="MiniMax-M1 benchmark performance and inference cost"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">arXiv 2025</div>
 
@@ -149,7 +149,7 @@ An open-weight reasoning model with hybrid attention and efficient test-time com
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/adcnet.webp"><img src="/images/publications/adcnet.webp" width="612" height="900" loading="lazy" alt="ADCNet model framework"></a>
+<div class="home-pub-figure"><a href="/images/publications/adcnet.webp"><img src="/images/publications/adcnet.webp" width="612" height="900" loading="lazy" alt="ADCNet model framework"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">BIB 2025</div>
 
@@ -164,7 +164,7 @@ A unified deep learning framework for antibody-drug conjugate activity predictio
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/malariaflow.webp"><img src="/images/publications/malariaflow.webp" width="685" height="900" loading="lazy" alt="MalariaFlow study workflow"></a>
+<div class="home-pub-figure"><a href="/images/publications/malariaflow.webp"><img src="/images/publications/malariaflow.webp" width="685" height="900" loading="lazy" alt="MalariaFlow study workflow"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">EJMC 2024</div>
 
@@ -179,7 +179,7 @@ A curated antimalarial activity prediction platform for multistage phenotypic dr
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/uni-smart.webp"><img src="/images/publications/uni-smart.webp" width="460" height="305" loading="lazy" alt="Uni-SMART model overview"></a>
+<div class="home-pub-figure"><a href="/images/publications/uni-smart.webp"><img src="/images/publications/uni-smart.webp" width="460" height="305" loading="lazy" alt="Uni-SMART model overview"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">arXiv 2024</div>
 
@@ -194,7 +194,7 @@ Multimodal scientific literature understanding for molecules, tables, and charts
 </div>
 
 <div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/fg-bert.webp"><img src="/images/publications/fg-bert.webp" width="673" height="900" loading="lazy" alt="FG-BERT pretraining framework"></a>
+<div class="home-pub-figure"><a href="/images/publications/fg-bert.webp"><img src="/images/publications/fg-bert.webp" width="673" height="900" loading="lazy" alt="FG-BERT pretraining framework"></a></div>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">BIB 2023</div>
 
