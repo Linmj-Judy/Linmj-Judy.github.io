@@ -147,6 +147,26 @@
     }
   }
 
+  .home-pub-figure {
+    display: block;
+    width: 100%;
+    max-width: 16em;
+    margin-bottom: 0.7em;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 12em;
+      object-fit: contain;
+    }
+
+    @include breakpoint($medium) {
+      flex: 0 0 30%;
+      margin-bottom: 0;
+    }
+  }
+
   .home-pub-venue {
     margin-bottom: 0.35em;
     color: $dark-gray;
@@ -155,11 +175,6 @@
     font-weight: bold;
     line-height: 1.4;
 
-    @include breakpoint($medium) {
-      flex: 0 0 7.2em;
-      margin-bottom: 0;
-      text-align: right;
-    }
   }
 
   .home-pub-body {
@@ -173,7 +188,7 @@
       line-height: 1.5;
     }
 
-    p:first-child {
+    .home-pub-venue + p {
       margin-bottom: 0.35em;
       font-size: $type-size-5;
       line-height: 1.35;
