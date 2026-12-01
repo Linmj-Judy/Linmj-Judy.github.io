@@ -13,7 +13,7 @@ I am **Mujie Lin (林慕婕)**, a master’s student in Computer Science and Tec
 
 My research focuses on **AI for Science** and **LLM for Science**, spanning **scientific reasoning and agents, biomolecular dynamics and design, and generative modeling**. I am particularly interested in building reliable scientific AI systems that combine foundation model reasoning, physically grounded generation, and verifiable scientific computation.
 
-If you would like to discuss my research or explore a collaboration, please [get in touch by email](mailto:{{ site.author.email }}).
+Feel free to [reach out](mailto:{{ site.author.email }}) if you're interested in my research or potential collaborations!
 
 <iframe id="research-interests"
   src="{{ '/research-interests.html' | relative_url }}"
@@ -43,6 +43,22 @@ If you would like to discuss my research or explore a collaboration, please [get
 <small># and * indicate equal contribution.</small>
 
 <div class="home-publication" markdown="1">
+<a class="home-pub-figure" href="/images/publications/biodynaspec.webp"><img src="/images/publications/biodynaspec.webp" width="785" height="508" loading="lazy" alt="BioDynaSpec spatio-spectral diffusion framework"></a>
+<div class="home-pub-body" markdown="1">
+<div class="home-pub-venue">ICML 2026</div>
+
+**[BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation](/publication/2026-icml-biodynaspec)**
+
+**Mujie Lin**, Yutian Liu, Yudi Guo, Yanzhen Hou, Yiheng Tao, Ruochong Zheng, Kaiwen Cheng, Xin Shan, Youdong Mao, Jie Chen
+
+[[Paper](https://icml.cc/virtual/2026/poster/63769)] [[Code](https://github.com/Linmj-Judy/BioDynaSpec)]
+
+Autoregressive diffusion in the spatio-spectral domain for long-horizon protein dynamics generation.
+</div>
+</div>
+
+
+<div class="home-publication" markdown="1">
 <a class="home-pub-figure" href="/images/publications/bezicast.webp"><img src="/images/publications/bezicast.webp" width="1000" height="513" loading="lazy" alt="BeziCast representation forecasting"></a>
 <div class="home-pub-body" markdown="1">
 <div class="home-pub-venue">NeurIPS 2026</div>
@@ -68,7 +84,7 @@ Yutian Liu#, **Mujie Lin**#, Lanqian Zhang#, Meng Fan, Chang Liu†, Zhiwei Nie�
 
 [[Paper](https://arxiv.org/abs/2609.32309)]
 
-Joint generation of protein backbones and their second-order dynamics via a compact, physically constrained covariance representation.
+Dynamics-aware protein design through joint generation of protein backbones and physically structured motion covariance.
 </div>
 </div>
 
@@ -83,22 +99,7 @@ Gongbo Zhang*, Hao Li*, Yu Wang, **Mujie Lin**, Liuzhenghao Lv, Yicheng Mao, Yim
 
 [[Paper](https://arxiv.org/abs/2609.15096)] [[Code](https://github.com/PKU-YuanGroup/OpenAI4S)]
 
-Open-source scientific research agent with a persistent runtime, append-only Action Ledger, and workspace checkpoints for inspectable, resumable, and reproducible long-horizon studies.
-</div>
-</div>
-
-<div class="home-publication" markdown="1">
-<a class="home-pub-figure" href="/images/publications/biodynaspec.webp"><img src="/images/publications/biodynaspec.webp" width="785" height="508" loading="lazy" alt="BioDynaSpec spatio-spectral diffusion framework"></a>
-<div class="home-pub-body" markdown="1">
-<div class="home-pub-venue">ICML 2026</div>
-
-**[BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation](/publication/2026-icml-biodynaspec)**
-
-**Mujie Lin**, Yutian Liu, Yudi Guo, Yanzhen Hou, Yiheng Tao, Ruochong Zheng, Kaiwen Cheng, Xin Shan, Youdong Mao, Jie Chen
-
-[[Paper](https://icml.cc/virtual/2026/poster/63769)] [[Code](https://github.com/Linmj-Judy/BioDynaSpec)]
-
-Spatio-spectral generative modeling for long-horizon protein dynamics, reducing trajectory error by over 60% on ATLAS.
+An open-source scientific research agent with persistent execution and provenance tracking for long-horizon scientific discovery.
 </div>
 </div>
 
@@ -128,7 +129,7 @@ Aili Chen, Aonian Li, ..., **Mujie Lin**, ..., et al.
 
 [[Paper](https://arxiv.org/abs/2605.26494)] [[Models](https://huggingface.co/MiniMaxAI/MiniMax-M2)]
 
-Technical report on sparse Mixture-of-Experts models, agent-native reinforcement learning, and real-world agentic intelligence.
+A series of sparse mixture-of-experts models optimized for reasoning, coding, and agentic tasks.
 </div>
 </div>
 
@@ -143,7 +144,7 @@ Aili Chen, Aonian Li, ..., **Mujie Lin**, ..., et al.
 
 [[Paper](https://arxiv.org/abs/2506.13585)] [[Code](https://github.com/MiniMax-AI/MiniMax-M1)] [[Models](https://huggingface.co/collections/MiniMaxAI/minimax-m1)]
 
-Open-weight hybrid-attention reasoning model. I built automated evaluation infrastructure and reasoning benchmarks for large-scale model iteration.
+An open-weight reasoning model with hybrid attention and efficient test-time compute scaling.
 </div>
 </div>
 
@@ -207,28 +208,28 @@ Functional-group-based molecular representation learning for transferable molecu
 </div>
 </div>
 
-### SciGap
+<!-- ### SciGap
 {: #scigap}
 
-I proposed and led SciGap at MiniMax to study whether an agent can independently test a finding from the scientific literature. I built a pipeline that turns published findings into executable tasks and designed evaluations that check both the experimental steps and the final result.
+I proposed and led SciGap at MiniMax to study whether an agent can independently test a finding from the scientific literature. I built a pipeline that turns published findings into executable tasks and designed evaluations that check both the experimental steps and the final result. -->
 
 ## Research Experience
 {: #research-experience}
 
 **iQuestLab (UbiQuant) · Life Science LLM Research Intern**<br>
-Sep 2026 – present. I develop verifiable reasoning data for scientific LLM post-training and build distributed services that use scientific models and tools to evaluate candidate answers.
+Sep 2026 – present. 
 
 **MiniMax · LLM Algorithm Intern, Foundation Language Model Team**<br>
-Feb – Sep 2025. I led [SciGap](#scigap) and built evaluation infrastructure for the MiniMax-M1 and M2 series, including test-based verification of generated code.
+Feb – Sep 2025. 
 
 **Syneron Bio & KAUST Center of Excellence on Generative AI · Machine Learning Research Intern**<br>
-Dec 2024 – Mar 2025. I contributed to [SyntheticBench](/publication/2026-syntheticbench), curating data and comparing structure prediction methods for chemically modified peptides.
+Dec 2024 – Mar 2025.
 
 **Westlake University · Visiting Student, AI Computational Biology Lab**<br>
 Jul – Aug 2024.
 
 **DP Technology · AI for Science Research Intern**<br>
-Jul 2023 – Mar 2024. I developed biology evaluation tasks for [SciAssess](/publication/2025-sciassess) and [Uni-SMART](/publication/2024-uni-smart), covering scientific text and molecular diagrams.
+Jul 2023 – Mar 2024.
 
 [Research engineering projects](/engineering/)
 
